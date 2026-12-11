@@ -36,15 +36,15 @@ When a new resource provider starts the integration roadmap, ACCESS Support is n
 
 - **Description**: A short summary of the resource and what it is suited for.
 - **Get Support**: Links to your user guide, software list, job submission guide, allocation and usage pages, problem reporting, and FAQ.
-- **Get an account**: Whether an RP account is required, whether MFA is required, and how to request an account.
+- **Get an account**: How to request an account. The page also shows whether an RP account is required.
 - **Submitting jobs**: How jobs are submitted, and a queue specifications table listing each queue's purpose, node hardware, node count, and maximum wall time. Where XDMoD data is available, the table also shows recent wait times, wall times, and job counts per queue.
 - **Software**: The most used software on the resource, ranked from XDMoD job data where the ACCESS Metrics team receives your scheduler logs, otherwise the module list your resource publishes to the Software Documentation Service, plus a link to your full software list.
 - **Storage**: File systems, quotas, and external storage.
 - **File transfer**: Supported transfer methods.
-- **Login**: SSH login nodes and, where available, ACCESS OnDemand.
+- **Login**: SSH login nodes, whether MFA is required, and, where available, ACCESS OnDemand.
 - **Datasets**: Public datasets hosted on the resource, if any.
 
-Resources that share documentation, such as the CPU and GPU partitions of one system, can be presented as a resource group with one shared page and a short entry for each member.
+Resources that belong to one system, such as its CPU and GPU partitions, are presented as a resource group: an overview page for the system that links to a full page for each resource.
 
 You do not need to prepare content in a particular format. ACCESS Support works from whatever you already publish.
 
